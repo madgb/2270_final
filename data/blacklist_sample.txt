@@ -1,0 +1,5 @@
+http://malicious.com
+http://phishingsite.com
+https://spam.example/buy-now
+http://evil.co/login
+https://bad-domain.org/path?q=steal

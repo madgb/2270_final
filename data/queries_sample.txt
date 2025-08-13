@@ -1,0 +1,6 @@
+http://malicious.com
+https://google.com
+http://phishingsite.com
+https://github.com
+https://bad-domain.org/path?q=steal
+http://unknownsite.net
